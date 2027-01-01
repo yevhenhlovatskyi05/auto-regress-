@@ -86,5 +86,6 @@
 | 82 | 2026-12-29 | 16:10:29 | false |   |
 | 83 | 2026-12-30 | 15:20:53 | false |   |
 | 84 | 2026-12-31 | 15:38:17 | false |   |
+| 85 | 2027-01-01 | 16:07:31 | false |   |
 
 [![Run autotest](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMzAiIGhlaWdodD0iMzIiIHZpZXdCb3g9IjAgMCAxMzAgMzIiPgogIDxyZWN0IHdpZHRoPSIxMzAiIGhlaWdodD0iMzIiIHJ4PSI0IiBmaWxsPSIjMDBCRDZFIi8+CiAgPHRleHQgeD0iNjUiIHk9IjIwIiBmb250LWZhbWlseT0iUm9ib3RvLCBBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxNCIgZmlsbD0iI0ZGRkZGRiIgdGV4dC1hbmNob3I9Im1pZGRsZSI+UnVuIGF1dG90ZXN0PC90ZXh0Pgo8L3N2Zz4K)](https://github.com/yevhenhlovatskyi05/auto-regress-/actions/workflows/rc-regression-autotrigger.yml)
